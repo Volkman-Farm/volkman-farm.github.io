@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs>
+ <g id="slice" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-91 0C-94-55-52-88 0-90S93-53 92 1 55 89 0 90-94 54-91 0Z" fill="#f4d8a2" stroke="#5c4633" stroke-width="5"/>
+  <path d="M-80 0C-83-46-46-77 0-79S82-45 81 0 47 79 0 79-82 45-80 0Z" fill="#dfa454" fill-opacity=".45" stroke="#a86e3b" stroke-width="3"/>
+  <path d="M0-75Q-1-37 0-5M50-57Q24-28 4-4M78-6Q37-4 9 0M62 49Q34 29 7 5M8 75Q4 37 1 8M-45 63Q-23 32-5 6M-77 13Q-36 7-8 1M-60-45Q-28-24-6-4" fill="none" stroke="#b98348" stroke-width="3.5"/>
+  <path d="M-4-5Q4-7 8 0Q4 9-4 8Q-9 3-4-5Z" fill="#f7ead2"/>
+  <path d="M-65-8l11-6m11-33 7 8m72-14-3 10m22 54 10 2m-26 28 7 8m-31 6 4 10m-48-22-7 5" stroke="#c59660" stroke-width="2.5"/>
+ </g>
+ <g id="shoot" stroke="#3a5a2a" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-29 51Q0 23 9-23" fill="none" stroke-width="4"/>
+  <path d="M4-8C-19-11-26-30-21-43-3-40 8-31 5-12M7-16C13-43 35-54 53-51 54-32 34-14 7-16" fill="#8a9d68" stroke-width="3.5"/>
+ </g>
+</defs>
+<rect width="1200" height="630" fill="#f5ead3"/>
+<ellipse cx="603" cy="341" rx="426" ry="210" fill="#d5b98c" opacity=".38"/>
+<ellipse cx="600" cy="313" rx="424" ry="207" fill="#faf0db" stroke="#5c4633" stroke-width="7"/>
+<ellipse cx="600" cy="313" rx="387" ry="179" fill="none" stroke="#a08765" stroke-width="3"/>
+<path d="M255 369q50 79 169 99m380-290q66 12 119 58" fill="none" stroke="#ccb691" stroke-width="4" stroke-linecap="round"/>
+<use href="#slice" transform="translate(399 297) rotate(-23)"/>
+<use href="#slice" transform="translate(550 248) rotate(10)"/>
+<use href="#slice" transform="translate(719 272) rotate(26)"/>
+<use href="#slice" transform="translate(820 355) rotate(-14) scale(.82)"/>
+<use href="#slice" transform="translate(634 373) rotate(-9) scale(.95)"/>
+<use href="#slice" transform="translate(465 382) rotate(17) scale(.84)"/>
+<use href="#shoot" transform="translate(536 226) rotate(30) scale(.66)"/>
+<use href="#shoot" transform="translate(691 279) rotate(-35) scale(.72)"/>
+<use href="#shoot" transform="translate(643 385) rotate(32) scale(.58)"/>
+<path d="M351 404q18 11 40 5m361 29q24 8 45-4m-113-240q17-8 38-4" fill="none" stroke="#b4834c" stroke-width="3" opacity=".64" stroke-linecap="round"/>
+</svg>
