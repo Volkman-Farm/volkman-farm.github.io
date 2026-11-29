@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs>
+ <g id="cucumber" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-76-13Q0-28 77-13 73 36 46 58 2 91-44 63-71 47-76-13Z" fill="#91a76d" stroke="#455935" stroke-width="5"/>
+  <path d="M-66-7Q0-22 66-7 58 34 35 50 3 74-34 52-56 38-66-7Z" fill="#e5e6b2" stroke="#6e8051" stroke-width="3"/>
+  <path d="M-39 11q9-7 16 2-8 9-16-2m25 7q8-7 13 2-7 10-13-2m27 4q7-8 14-2-6 11-14 2m16-15q7-9 15-3-5 10-15 3m-37 31q7-6 15 0-9 10-15 0" fill="#f7edc7" stroke="#a5a171" stroke-width="2"/>
+  <path d="M-63 22l5 2m104 19 6-8m-28 33 7-3m-73-10 6 5" fill="none" stroke="#60794a" stroke-width="2.5"/>
+ </g>
+ <g id="pea" stroke="#3f5e32" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-39 58Q-11 28 5-5 19-37 44-41 59-43 61-33 61-19 47-21 40-22 41-29" fill="none" stroke-width="4.6"/>
+  <path d="M-11 19C-36 19-46 1-45-12-26-14-13-5-11 19Zm12-23C11-25 29-31 45-25 36-7 18-1 1-4Z" fill="#8a9f6d" stroke-width="3.6"/>
+  <path d="M-13 16l-23-21m42 0 27-16" fill="none" stroke-width="2"/>
+ </g>
+</defs>
+<rect width="1200" height="630" fill="#f5ead3"/>
+<ellipse cx="604" cy="372" rx="386" ry="181" fill="#d3b88e" opacity=".42"/>
+<path d="M239 294C257 451 370 517 600 529 826 527 943 462 961 294" fill="#e7d4ae" stroke="#5c4633" stroke-width="7" stroke-linecap="round"/>
+<path d="M321 434q111 70 276 70m138-12q66-12 122-48" fill="none" stroke="#ab926c" stroke-width="3.6" stroke-linecap="round"/>
+<ellipse cx="600" cy="291" rx="361" ry="162" fill="#fbf0da" stroke="#5c4633" stroke-width="7"/>
+<ellipse cx="600" cy="292" rx="325" ry="135" fill="#eee3c2" stroke="#ae9470" stroke-width="3.5"/>
+<path d="M321 326q35 44 115 65m350-197q62 16 95 48" fill="none" stroke="#cfb78e" stroke-width="3" stroke-linecap="round"/>
+<use href="#cucumber" transform="translate(387 270) rotate(-25) scale(.83)"/>
+<use href="#cucumber" transform="translate(516 239) rotate(17) scale(.96)"/>
+<use href="#cucumber" transform="translate(664 233) rotate(-14)"/>
+<use href="#cucumber" transform="translate(799 276) rotate(34) scale(.88)"/>
+<use href="#cucumber" transform="translate(471 332) rotate(18) scale(.87)"/>
+<use href="#cucumber" transform="translate(611 327) rotate(-22) scale(.96)"/>
+<use href="#cucumber" transform="translate(745 346) rotate(11) scale(.78)"/>
+<use href="#pea" transform="translate(475 261) rotate(-29) scale(.75)"/>
+<use href="#pea" transform="translate(622 253) rotate(20) scale(.92)"/>
+<use href="#pea" transform="translate(706 331) rotate(-41) scale(.70)"/>
+<use href="#pea" transform="translate(577 353) rotate(50) scale(.56)"/>
+<path d="M380 335l5 2m41-107 6-1m94 120 6 4m54-140 6 1m100 79 6-4m102 45 6 3m-34 36 5-2m75-80 4 3m-123-78 6 2m-170 157 5 3" fill="none" stroke="#a47e4c" stroke-width="3" stroke-linecap="round"/>
+</svg>
