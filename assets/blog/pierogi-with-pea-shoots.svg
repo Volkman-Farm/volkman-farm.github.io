@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<title>Pierogi with pea shoots</title>
+<rect width="1200" height="630" fill="#f4e9cf"/>
+<g fill="none" stroke="#805434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="32" y="32" width="1136" height="566" rx="17" opacity=".6"/>
+<ellipse cx="590" cy="332" rx="373" ry="215" fill="#f8efd9"/>
+<ellipse cx="590" cy="332" rx="340" ry="186" opacity=".6" stroke-width="2.5"/>
+<path d="M272 443Q400 534 563 544M710 131Q819 146 895 205" stroke-width="2.5"/>
+<defs><g id="dumpling">
+<path d="M-114 11Q-102-33-65-53Q-20-74 26-56Q75-39 111 12Q85 36 42 42Q-25 50-81 30Q-102 22-114 11Z" fill="#efd6a3"/>
+<path d="M-105 13Q-62 31-11 34Q52 37 102 14M-77 22l-2 10m21-5-2 10m22-7-1 9m22-7v9m22-8 2 9m20-10 3 9m19-12 4 9m17-15 4 8m14-17 5 7" stroke-width="2.5"/>
+<path d="M-68-15l10-6m12 8 6-3m14-12 13-2m19 12 10 1m14-10 11 5m9 7 8 5m-89 1 5-2m35 1 8 2m-47-25 8-3" opacity=".75" stroke-width="2.5"/>
+</g></defs>
+<use href="#dumpling" transform="translate(517 240) rotate(-12)"/>
+<use href="#dumpling" transform="translate(683 316) rotate(20)"/>
+<use href="#dumpling" transform="translate(472 374) rotate(10)"/>
+<path d="M708 442q17-13 22-28 17 14 39 14 29 0 40 16 15 21-18 31-47 14-90-4-23-12 7-29Z" fill="#fff8e6" stroke-width="3"/>
+<path d="M730 449q17 9 34 6m13-14q16 2 21 8" stroke-width="2" opacity=".7"/>
+</g>
+<g fill="#a7b975" stroke="#486336" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M558 412q26-61 68-97m-48 59q-3-32-27-54m42 30q32-17 58-9m-42-9q-5-28-23-45m49 91q23 3 42-9m-92 73q34-48 54-54" fill="none"/>
+<path d="M554 324q-28 0-36-27 31 0 36 27Zm31-34q-22-4-25-26 22 5 25 26Zm39 28q-4-25 23-36 1 26-23 36Zm23 25q16-20 44-6-21 16-44 6Zm27 28q16-21 43-14-12 22-43 14Zm-36 18q5-21 28-24-3 22-28 24Z"/>
+</g>
+<g fill="none" stroke="#805434" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M335 295l17-8m-8 10 12-2m445 91 12 8m-4-12 18 4m-297 91 13 2m-18 4 14 3m267-226 11-3m-7 10 11-4"/></g>
+</svg>
