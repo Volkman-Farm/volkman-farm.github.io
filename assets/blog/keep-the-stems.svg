@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Cut microgreen shoots on a wooden cutting board">
+<rect width="1200" height="630" fill="#f5ead3"/>
+<g fill="none" stroke="#5c4633" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240 165 Q215 165 215 190 V450 Q215 475 240 475 H920 Q945 475 945 450 V350 H1010 Q1040 350 1040 320 V300 Q1040 270 1010 270 H945 V190 Q945 165 920 165 Z"/>
+<circle cx="1001" cy="310" r="12"/>
+<path d="M250 195 H420 M260 445 H490 M750 440 H900" stroke-width="3"/>
+</g>
+<g fill="none" stroke="#3a5a2a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(360 402) rotate(-20)"><path d="M0 0 Q-10 -70 0 -140"/><path d="M0 -115 C-55 -110 -75 -145 -64 -170 C-27 -175 -5 -150 0 -115 Z" fill="#f5ead3"/><path d="M0 -130 C10 -171 42 -190 67 -174 C68 -143 37 -124 0 -130 Z" fill="#f5ead3"/></g>
+<g transform="translate(520 403) rotate(10)"><path d="M0 0 Q-10 -70 0 -140"/><path d="M0 -115 C-55 -110 -75 -145 -64 -170 C-27 -175 -5 -150 0 -115 Z" fill="#f5ead3"/><path d="M0 -130 C10 -171 42 -190 67 -174 C68 -143 37 -124 0 -130 Z" fill="#f5ead3"/></g>
+<g transform="translate(680 400) rotate(-12)"><path d="M0 0 Q-10 -70 0 -140"/><path d="M0 -115 C-55 -110 -75 -145 -64 -170 C-27 -175 -5 -150 0 -115 Z" fill="#f5ead3"/><path d="M0 -130 C10 -171 42 -190 67 -174 C68 -143 37 -124 0 -130 Z" fill="#f5ead3"/></g>
+<g transform="translate(810 405) rotate(18)"><path d="M0 0 Q-10 -70 0 -140"/><path d="M0 -115 C-55 -110 -75 -145 -64 -170 C-27 -175 -5 -150 0 -115 Z" fill="#f5ead3"/><path d="M0 -130 C10 -171 42 -190 67 -174 C68 -143 37 -124 0 -130 Z" fill="#f5ead3"/></g>
+</g>
+</svg>
