@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+ <pattern id="paper" width="31" height="29" patternUnits="userSpaceOnUse"><circle cx="3" cy="6" r=".9" fill="#947651" opacity=".16"/><circle cx="22" cy="18" r=".7" fill="#947651" opacity=".12"/><path d="m14 25 3 -1" stroke="#ac9270" stroke-width=".7" opacity=".16"/></pattern>
+ <g id="pea" stroke="#755035" stroke-linejoin="round"><path fill="#c99554" stroke-width="4" d="M-25 15Q-34-1-21-14Q-7-29 11-21Q19-17 29-16L23-5Q34 11 22 22Q11 34-9 29Q-21 26-25 15Z"/><path d="M-17 3q4-15 22-13m9 27 5-3m-24 6 2 1" fill="none" stroke-width="2.4" stroke-linecap="round"/></g>
+ <g id="sprig" stroke="#485c37" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-13 54Q-6 24 15 7L23-9" fill="none" stroke-width="4"/>
+ <path d="M9 12Q-5 5-17 5Q-32 3-30-8Q-28-13-17-10Q-30-17-26-25Q-21-34-12-25Q-16-39-7-40Q4-41 5-26Q13-32 16-24Q21-17 13-5ZM18 11Q30-11 43-17Q55-20 58-12Q59-5 49-1Q61-2 60 7Q58 18 45 13Q48 23 39 25Q32 27 18 11Z" fill="#8fa370" stroke-width="3"/>
+ <path d="m18 10 23-8M8 10-7-20" fill="none" stroke-width="1.7"/>
+ </g>
+</defs>
+<path d="M0 0h1200v630H0z" fill="#f4ead7"/><path d="M0 0h1200v630H0z" fill="url(#paper)"/>
+<ellipse cx="549" cy="490" rx="333" ry="61" fill="#b39974" opacity=".18"/>
+<path d="M224 311q14 163 161 192 152 34 301-2 139-35 161-187Z" fill="#bc9c79" stroke="#67503a" stroke-width="7"/>
+<path d="M259 407q50 73 146 84m294-8q77-22 114-73" fill="none" stroke="#835e41" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="536" cy="296" rx="318" ry="155" fill="#e0c9a4" stroke="#67503a" stroke-width="7"/>
+<ellipse cx="536" cy="301" rx="286" ry="129" fill="#f5e9ce" stroke="#8a6e50" stroke-width="4"/>
+<path d="M284 306q32 66 132 79m204 6q109-17 161-65m-461-64q48-51 154-62m150 10q67 15 103 43" fill="none" stroke="#c7ae8b" stroke-width="3" stroke-linecap="round"/>
+<g>
+<use xlink:href="#pea" transform="translate(347 307) rotate(14)"/><use xlink:href="#pea" transform="translate(391 273) rotate(-22)"/><use xlink:href="#pea" transform="translate(427 246) rotate(18)"/><use xlink:href="#pea" transform="translate(477 240) rotate(48)"/>
+<use xlink:href="#pea" transform="translate(535 231) rotate(-25)"/><use xlink:href="#pea" transform="translate(588 245) rotate(23)"/><use xlink:href="#pea" transform="translate(642 251) rotate(9)"/><use xlink:href="#pea" transform="translate(693 274) rotate(-16)"/>
+<use xlink:href="#pea" transform="translate(723 312) rotate(50)"/><use xlink:href="#pea" transform="translate(682 337) rotate(-36)"/><use xlink:href="#pea" transform="translate(638 356) rotate(35)"/><use xlink:href="#pea" transform="translate(586 358) rotate(-41)"/>
+<use xlink:href="#pea" transform="translate(527 370) rotate(24)"/><use xlink:href="#pea" transform="translate(474 365) rotate(-43)"/><use xlink:href="#pea" transform="translate(424 348) rotate(10)"/><use xlink:href="#pea" transform="translate(378 341) rotate(33)"/>
+<use xlink:href="#pea" transform="translate(429 305) rotate(-20)"/><use xlink:href="#pea" transform="translate(474 281) rotate(36)"/><use xlink:href="#pea" transform="translate(526 277) rotate(52)"/><use xlink:href="#pea" transform="translate(577 284) rotate(-28)"/>
+<use xlink:href="#pea" transform="translate(627 291) rotate(20)"/><use xlink:href="#pea" transform="translate(670 306) rotate(-5)"/><use xlink:href="#pea" transform="translate(614 322) rotate(-40)"/><use xlink:href="#pea" transform="translate(564 327) rotate(35)"/>
+<use xlink:href="#pea" transform="translate(512 329) rotate(-21)"/><use xlink:href="#pea" transform="translate(468 322) rotate(43)"/>
+</g>
+<g><use xlink:href="#sprig" transform="translate(459 264) rotate(-40)"/><use xlink:href="#sprig" transform="translate(542 251) rotate(11) scale(.9)"/><use xlink:href="#sprig" transform="translate(614 310) rotate(69)"/><use xlink:href="#sprig" transform="translate(541 336) rotate(104) scale(.8)"/></g>
+<g transform="translate(900 438) rotate(-13)" stroke="#536644" stroke-linejoin="round">
+ <path d="M-22 4Q71 98 160-14l-5 23Q79 127-23 18Z" fill="#648051" stroke-width="5"/>
+ <path d="M-22 4l182-18Q81 86-22 4Z" fill="#b5c48e" stroke-width="5"/>
+ <path d="M65-5 18 15m47-20L47 31m18-36 24 30m-24-30 62 14" fill="none" stroke="#e4e4bd" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</svg>
