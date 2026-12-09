@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+<title id="title">A shallow bowl of white beans and broccoli microgreens</title>
+<rect width="1200" height="630" fill="#f7f1e5"/>
+<g fill="#efdcad" stroke="#715642" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#eddab4" d="M320 313c3 81 91 178 263 184 164 5 251-68 276-147l-7-36z"/>
+<path fill="#f8efdc" d="M320 311c2-80 117-140 263-140 152 0 271 55 275 135 4 79-118 148-275 148-150 0-265-65-263-143z"/>
+<path fill="#ecd8ae" d="M357 309c2-63 104-116 226-115 123 0 230 45 235 110 5 66-99 121-234 122-130 0-228-50-227-117z"/>
+<path fill="none" stroke-width="3.4" d="M364 403c44 52 126 73 210 76m96-6c56-10 108-29 139-57"/>
+<path fill="#f6e8c5" d="M272 404c-25-11-47-2-57 17-21 16-22 38-8 49 14 11 40 8 55-7 13-10 23-28 23-46l5-10-12 2z"/>
+<path fill="none" stroke-width="3.5" d="M218 459c20-4 38-20 52-46"/>
+<path fill="#e4c799" d="M898 414c-12 6-17 19-18 33-9 22 1 45 18 47 20 3 32-16 33-33 1-18-5-30-23-38l-4-14z"/>
+<path fill="none" stroke-width="3.4" d="M902 427c9 14 9 28 6 41"/>
+</g>
+<defs><path id="bean" d="M-20 1c0-13 12-22 25-21 10 1 18 7 18 16 0 8-5 13-11 15-6 2-11 0-14 3-7 5-18-3-18-13z"/><path id="leaf" d="M0 0C-19-1-23-12-16-17-11-22-1-16 0 0z"/></defs>
+<g fill="#f9eacc" stroke="#896a4e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bean" transform="translate(424 298) rotate(10)"/><use href="#bean" transform="translate(469 272) rotate(-20)"/><use href="#bean" transform="translate(505 303) rotate(44)"/><use href="#bean" transform="translate(548 256) rotate(9)"/><use href="#bean" transform="translate(618 253) rotate(42)"/><use href="#bean" transform="translate(674 268) rotate(-17)"/><use href="#bean" transform="translate(722 286) rotate(12)"/><use href="#bean" transform="translate(772 307) rotate(-29)"/><use href="#bean" transform="translate(711 332) rotate(28)"/><use href="#bean" transform="translate(744 356) rotate(-17)"/><use href="#bean" transform="translate(665 361) rotate(-18)"/><use href="#bean" transform="translate(611 373) rotate(20)"/><use href="#bean" transform="translate(555 386) rotate(-7)"/><use href="#bean" transform="translate(510 360) rotate(34)"/><use href="#bean" transform="translate(456 349) rotate(-19)"/><use href="#bean" transform="translate(571 338) rotate(-5)"/><use href="#bean" transform="translate(632 329) rotate(30)"/>
+<path fill="none" stroke="#ad8964" stroke-width="3.2" d="M415 327l12 3m52 54l10 4m195 3l13-5m-310-78 10-9m387 40 11-6m-96-94 10 2m-175 16 8-3"/>
+</g>
+<g stroke="#526346" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M512 325q40-38 72-53m-60 2q28 3 56 31m-17 40q26-54 66-67m-44 48q16-33 71-25m-45 39q20-26 62-25m-108 9q-15-29-41-33"/>
+</g>
+<g fill="#829669" stroke="#526346" stroke-width="3.4" stroke-linejoin="round">
+<use href="#leaf" transform="translate(524 274) rotate(6)"/><use href="#leaf" transform="translate(524 274) rotate(114)"/><use href="#leaf" transform="translate(583 272) rotate(23)"/><use href="#leaf" transform="translate(583 272) rotate(142)"/><use href="#leaf" transform="translate(628 278) rotate(38)"/><use href="#leaf" transform="translate(628 278) rotate(113)"/><use href="#leaf" transform="translate(655 301) rotate(31)"/><use href="#leaf" transform="translate(655 301) rotate(134)"/><use href="#leaf" transform="translate(673 315) rotate(137)"/><use href="#leaf" transform="translate(523 291) rotate(9)"/>
+</g>
+</svg>
