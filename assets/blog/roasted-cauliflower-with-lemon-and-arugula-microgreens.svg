@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+<title id="title">Cauliflower florets with arugula microgreens and a lemon wedge</title>
+<defs>
+ <path id="floret" d="M-37 29c-7-6-6-20 2-25-5-12 4-23 16-25 2-13 16-21 26-13 12-6 24 2 24 13 13 1 20 12 14 23 8 8 3 20-7 24-11 4-15 2-23 1L9 42H-5l-4-15c-10 5-21 7-28 2z"/>
+ <g id="piece">
+   <use href="#floret" fill="#ebd8af" stroke="#725139" stroke-width="4.2"/>
+   <path d="M-35 12q6-6 14-1m-7-13q9-5 17 1m-5-14q10-6 19 1m15 4q9-3 14 4m-8 16q7-4 15 0M-4 20l4 12m14-15-9 16" fill="none" stroke="#a68556" stroke-width="2.7"/>
+   <path d="M-22 21q8-4 15 2m21-32q7-2 11 4M-4-25q7 1 10 4" fill="none" stroke="#976b46" stroke-width="3.1"/>
+ </g>
+</defs>
+<rect width="1200" height="630" fill="#f7f1e5"/>
+<g stroke="#6b503b" stroke-width="5" stroke-linejoin="round">
+ <path fill="#e8d5b1" d="M326 304c12 107 115 169 271 169 155 0 260-66 275-169z"/>
+ <ellipse fill="#faf0dd" cx="600" cy="303" rx="274" ry="139"/>
+ <ellipse fill="#f0e1c2" cx="600" cy="305" rx="239" ry="108"/>
+ <path fill="none" stroke="#ad8b62" stroke-width="2.7" d="M418 421q64 38 155 43m62-1q97-6 145-41"/>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round">
+ <use href="#piece" transform="translate(472 278) rotate(-18) scale(1.07)"/>
+ <use href="#piece" transform="translate(549 252) rotate(-32) scale(1.02)"/>
+ <use href="#piece" transform="translate(648 250) rotate(24) scale(1.17)"/>
+ <use href="#piece" transform="translate(720 283) rotate(18) scale(1)"/>
+ <use href="#piece" transform="translate(487 338) rotate(-64) scale(1.08)"/>
+ <use href="#piece" transform="translate(575 340) rotate(-21) scale(1.17)"/>
+ <use href="#piece" transform="translate(662 331) rotate(39) scale(1.18)"/>
+ <path fill="#775536" d="M450 321l5 2-1 4-5-2zM696 369l5-2 3 4-5 2zM627 371l4 2-2 4-4-2zM543 287l5 1-1 3-5-1z"/>
+</g>
+<g stroke="#58704b" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+ <path fill="none" d="M597 316q-12-33-39-52m40 53q-1-37 15-60m-13 60q23-32 49-33m-52 20q-26-16-52-13m57 21q30-11 47-3m-24-17q7-16 24-25"/>
+ <path fill="#8da36d" d="M558 264q-17 1-23-15 3-7 9-2 2-12 8-7 9 5 6 24zM607 271q-7-14 2-24 4-4 7 3 8-8 11-2 3 12-20 23zM642 285q9-13 22-11 6 3-2 7 5 6-1 9-10 5-19-5zM543 291q-14 4-24-6-3-5 6-5-1-7 5-6 10 2 13 17zM642 307q9-6 20 0 3 4-5 6 2 4-3 5-8 0-12-11zM641 278q-3-13 9-23 6-2 5 6 8-4 9 2-2 10-23 15z"/>
+</g>
+<g stroke="#755334" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <path fill="#ddba68" d="M766 361l29-64q32 12 48 45l-69 29z"/>
+ <path fill="#efd891" d="M766 361l29-64q27 11 40 40z"/>
+ <path fill="none" stroke="#ac854c" stroke-width="2.7" d="M776 351l22-47m-22 47 35-39m-35 39 47-28m-47 28 56-17"/>
+</g>
+</svg>
