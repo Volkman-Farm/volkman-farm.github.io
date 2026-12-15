@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+ <rect width="1200" height="630" fill="#faf3e4"/>
+ <g transform="translate(600 320) scale(1.29) translate(-615 -317)">
+ <g stroke="#533d2c" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+   <path fill="#d4bc98" d="M711 318 853 368q13 5 10 17-4 12-19 8l-145-40z"/>
+   <path fill="#e9d4ae" d="M757 306q0 113-173 123-162-9-174-104l2-22z"/>
+   <ellipse cx="583" cy="299" rx="175" ry="96" fill="#e9d8b7"/>
+   <ellipse cx="583" cy="299" rx="156" ry="78" fill="#f4e5ca"/>
+ </g>
+ <defs>
+  <g id="dumpling" stroke="#614632" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-24-4q-1-14 19-18 22-4 30 10 9 15-2 25-13 13-35 5-12-6-12-22z" fill="#ddbb80"/>
+   <path d="M-12-10q-1 7 2 15m8-17q-2 8 2 16m8-17q-2 7 2 14" fill="none" opacity=".7"/>
+  </g>
+  <g id="shoot" stroke="#586445" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M0 21Q9 3 5-12" fill="none"/>
+   <path d="M5-9Q-11-7-13-19-7-29 5-15 9-30 21-25 25-16 5-9Z" fill="#84946a"/>
+  </g>
+ </defs>
+ <g>
+  <use href="#dumpling" transform="translate(477 281) rotate(22) scale(.82)"/>
+  <use href="#dumpling" transform="translate(525 263) rotate(-17)"/>
+  <use href="#dumpling" transform="translate(579 253) rotate(15) scale(.94)"/>
+  <use href="#dumpling" transform="translate(639 257) rotate(-19) scale(.85)"/>
+  <use href="#dumpling" transform="translate(687 283) rotate(25) scale(.88)"/>
+  <use href="#dumpling" transform="translate(504 317) rotate(-25) scale(.93)"/>
+  <use href="#dumpling" transform="translate(555 304) rotate(12)"/>
+  <use href="#dumpling" transform="translate(610 299) rotate(38)"/>
+  <use href="#dumpling" transform="translate(666 316) rotate(-13) scale(.99)"/>
+  <use href="#dumpling" transform="translate(552 348) rotate(-17) scale(.83)"/>
+  <use href="#dumpling" transform="translate(607 350) rotate(14) scale(.88)"/>
+  <use href="#dumpling" transform="translate(647 343) rotate(-25) scale(.72)"/>
+ </g>
+ <g>
+  <use href="#shoot" transform="translate(567 286) rotate(-42) scale(.88)"/>
+  <use href="#shoot" transform="translate(608 275) rotate(28)"/>
+  <use href="#shoot" transform="translate(586 312) rotate(37) scale(.85)"/>
+  <use href="#shoot" transform="translate(541 330) rotate(-11) scale(.73)"/>
+  <use href="#shoot" transform="translate(636 321) rotate(-60) scale(.9)"/>
+  <use href="#shoot" transform="translate(599 342) rotate(57) scale(.67)"/>
+ </g>
+ </g>
+</svg>
