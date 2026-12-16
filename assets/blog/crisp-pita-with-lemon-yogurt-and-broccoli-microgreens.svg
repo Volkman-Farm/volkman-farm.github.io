@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f8f4e9"/>
+<defs>
+  <g id="w" stroke="#57402e" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-47 34Q-38 5-6-53Q-3-56 1-52Q28-10 47 30Q28 47 3 49Q-24 48-47 34Z" fill="#dcbc87" stroke-width="4.5"/>
+    <path d="M-39 28Q-16 41 4 41Q26 40 39 29M-13 16l7-10m19 3 5 6M-3-17l3 4" fill="none" stroke="#99744d" stroke-width="2.6"/>
+  </g>
+  <g id="g" stroke="#536245" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 21Q5 6 2-9" fill="none"/><path d="M3-8Q-14-4-16-15Q-16-25-5-21L3-13Q8-27 17-23Q26-15 12-9Z" fill="#88976e"/>
+  </g>
+</defs>
+<g transform="translate(600 313) scale(1.65) translate(-600 -313)" stroke="#57402e" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="600" cy="335" rx="209" ry="105" fill="#e6d4b6" stroke-width="5"/>
+  <ellipse cx="600" cy="323" rx="209" ry="98" fill="#f3e6ce" stroke-width="5"/>
+  <path d="M422 322C437 268 532 245 600 246C690 246 761 274 778 321" fill="none" stroke="#c4a987" stroke-width="3"/>
+  <use xlink:href="#w" transform="translate(486 303) rotate(-41)"/>
+  <use xlink:href="#w" transform="translate(551 281) rotate(27) scale(.95)"/>
+  <use xlink:href="#w" transform="translate(473 355) rotate(-11) scale(.93)"/>
+  <use xlink:href="#w" transform="translate(541 351) rotate(68) scale(.95)"/>
+  <path d="M601 306Q610 384 683 387Q753 382 764 306Z" fill="#dccaab" stroke-width="5"/>
+  <ellipse cx="683" cy="303" rx="81" ry="46" fill="#e7d4b3" stroke-width="5"/>
+  <ellipse cx="683" cy="303" rx="67" ry="34" fill="#f2e7d3" stroke-width="3"/>
+  <path d="M630 318Q650 334 676 324M707 321Q725 318 736 307" fill="none" stroke="#c0a786" stroke-width="2"/>
+  <use xlink:href="#g" transform="translate(658 305) rotate(-55) scale(.78)"/>
+  <use xlink:href="#g" transform="translate(684 297) rotate(-23) scale(.85)"/>
+  <use xlink:href="#g" transform="translate(704 299) rotate(38) scale(.78)"/>
+  <use xlink:href="#g" transform="translate(686 315) rotate(-79) scale(.68)"/>
+  <use xlink:href="#g" transform="translate(718 308) rotate(67) scale(.61)"/>
+</g>
+</svg>
