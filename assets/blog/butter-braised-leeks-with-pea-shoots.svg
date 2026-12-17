@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f8f4e9"/>
+<defs>
+<g id="leek" stroke="#57402e" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-100-23 Q-33-40 83-31 Q105-24 104 8 Q103 25 81 30 Q-18 37-99 24 Q-113 6-100-23Z" fill="#d6b783" stroke-width="4.5"/>
+<path d="M-98-22 Q-24-31 85-27 Q99-22 97-6 Q85 8 61 9 Q-28 14-103 7Z" fill="#ead3aa" stroke-width="3"/>
+<path d="M-94-15 Q-30-21 83-19 M-96-7Q-41-12 78-11 M-90 0Q-44-1 58-3 M-94 17Q-42 22 26 20" fill="none" stroke="#a2845c" stroke-width="2.3"/>
+<path d="M66 18q22-1 30-9m-169-6 21-2m44 22 25-1" fill="none" stroke="#906a43" stroke-width="2.4"/>
+</g>
+<g id="shoot" stroke="#536143" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M-24 35Q-2 13 4-13Q9-22 20-24 M1-4Q-8-17-22-16 M4 0Q29-7 29-20 Q29-27 23-24" fill="none"/>
+<path d="M-8-10Q-33-6-38-23Q-17-30-8-10Z M11-13Q12-36 31-42Q39-22 11-13Z M1 4Q17-11 28 1Q24 17 1 4Z" fill="#89966d"/>
+</g>
+</defs>
+<ellipse cx="600" cy="327" rx="274" ry="155" fill="#efe4cf" stroke="#57402e" stroke-width="5"/>
+<ellipse cx="600" cy="324" rx="250" ry="132" fill="#f7eddc" stroke="#826d56" stroke-width="3"/>
+<path d="M411 358Q444 390 486 396 M727 230q47 14 68 39" fill="none" stroke="#aa8e69" stroke-width="2.5" stroke-linecap="round"/>
+<g transform="translate(548 266) rotate(-19)"><use xlink:href="#leek"/></g>
+<g transform="translate(638 296) rotate(-17) scale(1.08 1)"><use xlink:href="#leek"/></g>
+<g transform="translate(530 338) rotate(-24)"><use xlink:href="#leek"/></g>
+<g transform="translate(658 368) rotate(-16)"><use xlink:href="#leek"/></g>
+<g transform="translate(567 295) rotate(-29)"><use xlink:href="#shoot"/></g>
+<g transform="translate(656 310) rotate(26) scale(.9)"><use xlink:href="#shoot"/></g>
+<g transform="translate(701 354) rotate(59) scale(.85)"><use xlink:href="#shoot"/></g>
+<g transform="translate(558 369) rotate(-66) scale(.82)"><use xlink:href="#shoot"/></g>
+</svg>
