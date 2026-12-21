@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f8f4e9"/>
+<defs>
+<g id="wedge" stroke="#57402e" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-112 28 Q-125 10-118-14 Q-105-62-68-79 Q-15-99 39-69 L108 29 Q33 58-13 55 Q-72 53-112 28Z" fill="#ddbf8c" stroke-width="5"/>
+<path d="M-109 25Q-63 37-15 38Q39 40 104 27L105 34Q39 63-11 58Q-65 57-112 32Z" fill="#b58a59" stroke-width="3"/>
+<path d="M97 27Q37 34-25 16Q-73 0-98-31M87 24Q35 16-7-6Q-40-26-55-64M76 17Q22-5 7-46M96 33Q33 45-34 30Q-80 19-112 3" fill="none" stroke="#98744e" stroke-width="3"/>
+<path d="m-103 12 9 3m-10-38 12-9m99-35 9 3m7 104 16-2" fill="none" stroke-width="2.8"/>
+</g>
+<g id="greens" fill="#859365" stroke="#536143" stroke-width="3" stroke-linecap="round">
+<path d="M-14 24Q3 3 3-20m-1 14q-12-2-24-14m25 9q11-5 19-17" fill="none"/>
+<path d="M-8-15q-19 4-22-14q16-3 22 14ZM8-18Q9-38 28-40q4 16-20 22ZM3-1q18-15 25-3Q22 12 3-1Z"/>
+</g>
+</defs>
+<ellipse cx="600" cy="330" rx="264" ry="151" fill="#eee1c8" stroke="#57402e" stroke-width="5"/>
+<ellipse cx="600" cy="326" rx="229" ry="119" fill="#f3e8d4" stroke="#a4855e" stroke-width="2.5"/>
+<use xlink:href="#wedge" transform="translate(515 278) rotate(-23) scale(.91)"/>
+<use xlink:href="#wedge" transform="translate(667 293) rotate(23) scale(.89)"/>
+<use xlink:href="#wedge" transform="translate(606 370) rotate(-9)"/>
+<use xlink:href="#greens" transform="translate(538 268) rotate(-22) scale(.75)"/>
+<use xlink:href="#greens" transform="translate(652 301) rotate(34) scale(.66)"/>
+<use xlink:href="#greens" transform="translate(582 364) rotate(-33) scale(.73)"/>
+<use xlink:href="#greens" transform="translate(648 368) rotate(45) scale(.69)"/>
+</svg>
