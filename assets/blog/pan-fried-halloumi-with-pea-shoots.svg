@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img"><title>Illustration of golden slices of halloumi with green pea shoots on a cream plate</title>
+<rect width="1200" height="630" fill="#f8f4e9"/>
+<g stroke="#654c37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#ead9b9" d="M306 344q24 132 294 143 266-8 294-143z"/>
+<ellipse fill="#fcf8ee" cx="600" cy="331" rx="298" ry="132"/>
+<ellipse fill="none" opacity=".55" cx="600" cy="333" rx="254" ry="103"/>
+<path fill="#e6c18a" d="M378 307q-5-7 5-14l137-70q9-4 18 1l95 51q9 5 8 18l-1 44q-1 8-10 12l-142 63q-9 4-18-2l-85-48q-8-5-8-13z"/>
+<path fill="#f1dcb0" d="M383 293l137-70q9-4 18 1l95 51q9 5-1 12l-143 65q-9 5-18-1l-85-48q-11-6-3-10z"/>
+<path fill="none" stroke="#ac804f" stroke-width="5" d="M423 290q57-27 108-49m-77 63q61-29 105-48m-74 63q59-27 103-48"/>
+<path fill="#d6a66c" d="M568 322l153-57q12-4 22 1l73 51q8 7 8 16l-3 43q-1 8-12 12l-146 55q-8 3-17-2l-72-46q-10-6-10-16z"/>
+<path fill="#f0d6a0" d="M572 320l149-55q12-4 22 1l73 51q8 7-2 12l-152 58q-8 3-17-2l-70-46q-14-8-3-19z"/>
+<path fill="none" stroke="#ac804f" stroke-width="5" d="M606 317q58-22 126-48m-95 66 115-45m-90 67 117-44"/>
+<path fill="#eac774" d="M355 405q31-42 76-50l32 67q-56 28-108-17z"/>
+<path fill="#f5de90" d="M355 405q30-40 76-50l32 67q-61 19-108-17z"/>
+<path fill="none" stroke-width="3" d="m370 405 59-49m-38 60 37-55m11 57-7-57"/>
+</g>
+<g fill="#7f9263" stroke="#4f6744" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" d="M468 375q30-46 86-56m-22 57q-5-35-28-64m40 53q52-24 93-39m8 81q20-37 58-52m69 33q-8-32 10-45m-279 53q16-23 43-35"/>
+<path d="M553 320q-27 4-42-13 23-15 42 13zm-1 0q12-29 34-23 1 20-34 23zm-48-7q-27-4-31-27 25-6 31 27zm1 0q5-26 25-30 6 22-25 30zm131 13q-29-5-33-24 25-9 33 24zm-1 0q27-24 44-8-10 20-44 8zm67 30q-24-4-30-22 22-13 30 22zm-1 0q29-12 42 6-16 15-42-6zm80-13q-23-16-13-34 20 2 13 34zm0 0q22-23 39-9-6 20-39 9zm-237 18q-25 7-37-10 20-16 37 10zm-1 0q5-26 25-26 8 20-25 26z"/>
+<path fill="none" stroke-width="3" d="M561 357q20-22 32-10 9 11-5 16-9 1-6-7m128 26q-4-20 17-19 14 1 8 11-7 7-13 1"/>
+</g>
+</svg>
