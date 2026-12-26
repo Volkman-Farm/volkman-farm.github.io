@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<title>Illustration of a shallow plate of thin apple and fennel slices topped with green kale microgreens</title>
+<rect width="1200" height="630" fill="#f7f3e9"/>
+<defs>
+  <g id="apple"><path d="M-61 0Q-43-51 3-59Q51-55 65-11Q45 39 4 47Q-39 37-61 0Z" fill="#eddbaf"/><path d="M-61 0Q-43-51 3-59Q51-55 65-11" fill="none" stroke="#987544" stroke-width="6"/><path d="M-36 1Q-12-23 22-24" fill="none" stroke="#aa9068" stroke-width="3"/></g>
+  <g id="fennel"><path d="M-66 13Q-19-44 52-25L67-4Q2-15-42 37Z" fill="#efe5cb"/><path d="M-35 16Q-3-11 43-10" fill="none" stroke="#b39d77" stroke-width="3"/></g>
+  <g id="sprig" stroke="#53684a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-17 33Q6 3 24-29" fill="none"/><path d="M4 5Q-24 6-33-15Q-7-25 4 5Z" fill="#849466"/><path d="M16-12Q20-38 45-31Q45-10 16-12Z" fill="#9aab74"/></g>
+</defs>
+<g stroke="#654c37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M282 326Q298 473 600 489Q888 473 918 326" fill="#e5d5b4"/>
+  <ellipse cx="600" cy="323" rx="319" ry="150" fill="#fbf7ec"/>
+  <ellipse cx="600" cy="323" rx="273" ry="116" fill="#f3e9d3" stroke="#b09b7c" stroke-width="3"/>
+  <use href="#fennel" transform="translate(432 305) rotate(-24) scale(1.08)"/>
+  <use href="#apple" transform="translate(478 284) rotate(20) scale(.95)"/>
+  <use href="#fennel" transform="translate(524 342) rotate(15) scale(1.15)"/>
+  <use href="#apple" transform="translate(570 352) rotate(38) scale(.93)"/>
+  <use href="#fennel" transform="translate(609 271) rotate(-32) scale(1.18)"/>
+  <use href="#apple" transform="translate(682 277) rotate(-18) scale(.96)"/>
+  <use href="#fennel" transform="translate(720 358) rotate(13) scale(1.1)"/>
+  <use href="#apple" transform="translate(773 314) rotate(33) scale(.78)"/>
+  <use href="#fennel" transform="translate(648 354) rotate(-8) scale(.82)"/>
+  <path d="M466 363l9 3m85-101 8 3m161 53 11 2m-111 57 10-3" fill="none" stroke="#987544" stroke-width="3"/>
+</g>
+<g>
+  <use href="#sprig" transform="translate(489 294) rotate(-32) scale(.78)"/>
+  <use href="#sprig" transform="translate(563 315) rotate(24) scale(.9)"/>
+  <use href="#sprig" transform="translate(613 285) rotate(-20) scale(.78)"/>
+  <use href="#sprig" transform="translate(672 325) rotate(39) scale(.92)"/>
+  <use href="#sprig" transform="translate(722 292) rotate(-16) scale(.76)"/>
+</g>
+</svg>
