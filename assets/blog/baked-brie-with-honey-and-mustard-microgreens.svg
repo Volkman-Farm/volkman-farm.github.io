@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<title>Illustration of a round of warm Brie with honey and mustard microgreens, served with crackers</title>
+<rect width="1200" height="630" fill="#f7f3e9"/>
+<defs>
+  <g id="sprig" stroke="#53684a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M-12 34Q2 9 25-31" fill="none"/><path d="M5 7Q-24 8-29-15Q-4-21 5 7Z" fill="#829464"/><path d="M17-12Q19-38 43-32Q43-10 17-12Z" fill="#9aaa75"/></g>
+  <g id="cracker" stroke="#654c37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-35-38L38-38 42 38-40 36Z" fill="#e2c38d"/><path d="M-17-20h1m26-1h1m10 23h1m-36 15h1" fill="none" stroke="#9e7a49" stroke-width="5"/></g>
+</defs>
+<g stroke="#654c37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M272 330Q303 471 588 486Q865 469 904 330" fill="#e6d7b9"/>
+  <ellipse cx="588" cy="327" rx="316" ry="143" fill="#fbf7ec"/>
+  <ellipse cx="588" cy="329" rx="272" ry="111" fill="none" stroke="#b49e7d" stroke-width="3"/>
+  <path d="M405 290Q411 276 449 257Q589 185 735 258Q772 280 773 294L773 362Q759 423 589 432Q432 418 405 362Z" fill="#eadbc2"/>
+  <ellipse cx="589" cy="290" rx="184" ry="81" fill="#f6ead1"/>
+  <path d="M421 353Q466 399 589 405Q704 401 755 356" stroke="#b69e77" stroke-width="4" fill="none"/>
+  <path d="M436 277Q489 225 582 228Q672 224 734 268" stroke="#d7c29f" stroke-width="4" fill="none"/>
+  <path d="M475 277Q530 248 606 264Q686 281 647 294Q607 305 547 296Q502 289 514 317Q544 341 650 322" stroke="#b88942" stroke-width="7" fill="none"/>
+  <path d="M672 298q-9 12-4 22q6 9 15 1q6-9-11-23Z" stroke="#b88942" fill="#d6aa61" stroke-width="3"/>
+</g>
+<g>
+  <use href="#cracker" transform="translate(807 394) rotate(-18) scale(.92)"/>
+  <use href="#cracker" transform="translate(879 400) rotate(13) scale(.98)"/>
+  <use href="#cracker" transform="translate(846 457) rotate(-29) scale(1)"/>
+  <use href="#sprig" transform="translate(522 269) rotate(-28) scale(.78)"/>
+  <use href="#sprig" transform="translate(578 290) rotate(25) scale(1)"/>
+  <use href="#sprig" transform="translate(628 260) rotate(-17) scale(.84)"/>
+  <use href="#sprig" transform="translate(662 309) rotate(39) scale(.78)"/>
+</g>
+</svg>
