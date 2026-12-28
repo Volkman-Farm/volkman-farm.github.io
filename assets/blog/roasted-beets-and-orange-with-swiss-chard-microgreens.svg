@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<title>Illustration of a cream plate with roasted beet wedges, orange segments and Swiss chard microgreens</title>
+<rect width="1200" height="630" fill="#f8f4e9"/>
+<g stroke="#654c37" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#ead9b9" d="M278 317q28 190 322 196 296-6 322-196z"/>
+  <ellipse cx="600" cy="313" rx="324" ry="151" fill="#fcf8ee"/>
+  <ellipse cx="600" cy="313" rx="276" ry="120" fill="none" stroke="#c7b98f" stroke-width="3"/>
+  <g fill="#a45d60" stroke="#6b3938">
+    <path d="M389 310q22-57 95-58l37 75q-61 34-132-17z"/>
+    <path d="M568 252q45-39 104-9l25 75q-77 35-129-66z"/>
+    <path d="M621 366q51-45 113-26l30 56q-79 57-143-30z"/>
+    <path d="M468 369q42-36 100-23l29 53q-69 39-129-30z"/>
+  </g>
+  <g fill="#f3c37a" stroke="#ac854a" stroke-width="4">
+    <path d="M453 266q26-53 79-44l46 71q-68 20-125-27z"/>
+    <path d="M705 277q39-45 91-20l17 67q-68 38-108-47z"/>
+    <path d="M540 339q34-49 87-28l17 67q-69 30-104-39z"/>
+    <path d="M774 353q36-38 78-8l-8 59q-43 17-70-51z"/>
+  </g>
+  <g fill="none" stroke="#b48550" stroke-width="3">
+    <path d="m470 262 68 18m-47-43 48 43m186-11 45 44m14-50-14 50m-202 27 53 31m-22-51 22 51m176-20 29 42"/>
+  </g>
+  <g fill="none" stroke="#6b3938" stroke-width="3" opacity=".65">
+    <path d="M411 289q34-21 65-14m-53 23q31-16 56-9m105-38q37-16 70-2m-8 124q42-22 72-19m-232 21q32-15 61-11"/>
+  </g>
+</g>
+<g stroke="#4f6744" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="#82966b">
+  <g transform="translate(483 311) rotate(-25)"><path d="M0 24L0-14" stroke="#a76866" fill="none"/><path d="M0-14q-19 2-22-10 13-10 22 10zm0 0q19 2 22-10-13-10-22 10z"/></g>
+  <g transform="translate(583 285) rotate(22)"><path d="M0 24L0-14" stroke="#a76866" fill="none"/><path d="M0-14q-19 2-22-10 13-10 22 10zm0 0q19 2 22-10-13-10-22 10z"/></g>
+  <g transform="translate(667 323) rotate(-18)"><path d="M0 24L0-14" stroke="#a76866" fill="none"/><path d="M0-14q-19 2-22-10 13-10 22 10zm0 0q19 2 22-10-13-10-22 10z"/></g>
+  <g transform="translate(741 348) rotate(40)"><path d="M0 24L0-14" stroke="#a76866" fill="none"/><path d="M0-14q-19 2-22-10 13-10 22 10zm0 0q19 2 22-10-13-10-22 10z"/></g>
+  <g transform="translate(574 389) rotate(-32)"><path d="M0 24L0-14" stroke="#a76866" fill="none"/><path d="M0-14q-19 2-22-10 13-10 22 10zm0 0q19 2 22-10-13-10-22 10z"/></g>
+</g>
+</svg>
